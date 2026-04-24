@@ -1,0 +1,175 @@
+.heading {
+	font-family: "Times New Roman", Times, serif;
+	font-size: 24px;
+	color: #00195C;
+}
+#main {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+#main a {
+	color: #00195C;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+#main a:hover {
+	color: #000000;
+	text-decoration: none;
+}
+.bodytext {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+.subheading {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	font-weight: bold;
+	color: #00195C;
+}
+.small {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	}
+tr.ruled {
+	background-color: #FAF6E5;
+	}
+.name {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	font-weight: bold;
+	color: #8E2D2D;
+}
+.undername {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #B67979;
+	padding-left: 2px;
+}
+#menu {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+#menu ul {
+	padding: 0px;
+	margin: 0px;
+	list-style: none;
+	}
+#menu li {
+	position: relative;
+	float: left;
+	background-image: url(../images/menu_off.gif);
+	border-right:1px solid #FFFFFF;
+	}
+#menu li a {
+	text-decoration:none;
+	color: #FFFFFF;
+	padding-left: 10px;
+	padding-right: 10px;
+	line-height: 30px;
+	}
+#menu li:hover, #menu li.over {
+	background-image: url(../images/menu_on.gif);
+	}
+#menu li a:hover {
+	background-color: transparent;
+	}
+#menu ul ul {
+	position: absolute;
+	top: 30px;
+	left: 0;
+	width: 180px;
+	display: none;
+	border-top:1px solid #FFFFFF;
+	border-left:1px solid #FFFFFF;
+	border-right:1px solid #FFFFFF;
+	}
+#menu ul ul li {
+	display: block;
+	border: none;
+	background: url(../images/menu_on.gif);
+	}
+#menu ul ul li a {
+	line-height: 13px;
+	color: #FFFFFF;
+	text-decoration: none;
+	font-size: 11px;
+	width: 180px;
+	text-indent: 8px;
+	display: block;
+	border-bottom:1px solid #FFFFFF;
+	padding: 5px 0px 5px 0px;
+	}
+#menu ul ul li a:hover {
+	background-image: url(../images/menu_off.gif);
+	}
+
+li > ul {
+	top: auto;
+	left: auto;
+	}
+	
+/* Fix IE. Hide from IE Mac \*/
+* html #menu ul li { float: left; height: 1%; }
+* html #menu ul li a { height: 1%; }
+/* End */
+
+		
+#menu li:hover ul, #menu li.over ul { 
+	display: block; 
+} /* The magic */
+#calendar {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+#calendar a {
+	color: #000000;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 9px;
+}
+#calendar a:hover {
+	color: #000000;
+	text-decoration: none;
+}
+.subheading2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 24px;
+	font-weight: bold;
+	color: #000000;
+}
+
+tr.trcolor1 {
+	background-color: #EEEEEE;
+}
+tr.trcolor2 {
+	background-color: #FAFAFA;
+}
+tr.trcolor3 {
+	background-color: #000000;
+}
+tr.trcolor4 {
+	background-color: #000000;
+}
+tr.trcolor5 {
+	background-color: #666666;
+}
+.bodytext11 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+}
+.bodytext10 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+}
+#footer {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #000000;
+}
+#footer a {
+	font-size: 12px;
+	color: #000000;
+}
+#footer a:hover {
+	color: #FFFFFF;
+	text-decoration: none;
+}
